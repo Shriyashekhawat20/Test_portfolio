@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+  *{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'playfair display',serif;
+  }
+  html{
+    scroll-behavior: smooth;
+  }
+  body{
+    height:50vh;
+    width: 160vw;
+    background-color: #faf5e4;
+  }
+  a{
+    text-decoration: none;
+    color: #004445c9;
+  }
+    header{
+      display:flex;
+    align-items: center;
+    justify-content: space-between;
+    height:5vh;
+    color: #004445;
+    width:85vh;
+    position: fixed;
+    background-color:  #faf5e4;
+    }
+    .nav-menu{
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      margin-right: 70px;
+      font-size: 25px;
+      
+    }
+    .btn{
+      padding: 10px 20px;
+      font-size: 22px;
+      border-radius: 10px;
+      color: #f8b400;
+      background-color: #004445;
+      transition: 0.1s;
+    }
+    .btn:hover{
+      background-color: ;
+      scale: 1.05;
+      color: #ffffff;
+    }
+    .name{
+      margin-left: 50px;
+      font-size: 20px;
+    }
+    .container{
+      height:40vh;
+    
+      display: flex;
+    }
+    .left{
+      width: 70vw;
+      height: 50vh;
+    
+    }
+    .right{
+         width: 80vw;
+      height:50vh;
+    
+      display: flex;
+      align-items: center;
+      
+    }
+     img{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 170px;
+      margin-left: 150px;
+      border-radius: 180px;
+      border: 10px solid;
+    }
+    .content{
+      height:30vh;
+      width: 60vw;
+      text-align: justify;
+    }
+    .content h1{
+      font-size: 70px;
+    }
+    .content p{
+      font-size: 20px;
+    }
+    .content button{
+      padding: 10px 20px;
+      background-color: #004445;
+      color: white;
+      font-size: 20px;
+    }
+    .about{
+      display:flex;
+      flex-direction: column;
+      align-items: center;
+      height:45vh;
+    }
+    .heading{
+      height: 10vh;
+      font-size: 30px;
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      color: #004445;
+    }
+    .about-content{
+      background-color: #004445;
+      height: 40vh;
+      width: 120vw;
+      transition: 0.2s;
+      border-radius: 30px;
+      color: white;
+      font-size: 30px;
+      justify-content: center;
+      align-items: center;
+      padding: 90px 50px 50px 50px;
+      text-align: justify;
+    }
+    .about-content:hover{
+      box-shadow: 0px 0px 20px black;
+    }
+    .services{
+      height:50vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .s1{
+      margin-top: 250px;
+    }
+    .services-grid{
+      display: grid;
+      grid-template-columns:400px 400px 400px;
+      grid-template-rows:300px 300px;
+      gap:30px;
+    }
+    .card{
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+     background-color: #004445;
+     color: wheat;
+     padding: 20px;
+     border-radius: 20px;
+    }
+    .card h1{
+      transition: 0.2s;
+    }
+    .card:hover{
+      transform: rotate(5deg);
+      box-shadow: 15px 15px 0 black;
+    }
+    .card h1:hover{
+      transform: translateX(20px);
+    }
+    .contact{
+      height: 40vh;
+      display:flex;
+    }
+    .contact-left{
+      height: 40vh;
+      width: 80vw;
+      display:flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .contact-right{
+      height: 40vh;
+      width: 80vw;
+      display: flex;
+     justify-content: center;
+    align-items:center;
+    }
+    .left-center{
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: justify;
+      width: 35vw;
+    }
+    .left-center h1{
+      font-size:55px;
+    }
+    .left-center p{
+      font-size: 25px;
+    }
+    .social-logo img{
+      border: none;
+      height: 50px;
+      width: 50px;
+    }
+    .social-logo{
+      display: flex;
+    }
+    .a1{
+      margin-top: 30px;
+      margin-left: 10px;
+    }
+    .a2{
+      margin-left: 20px;
+      margin-top: 30px;
+    }
+    .a3{
+      margin-left: 20px;
+      margin-top: 30px;
+    }
+    .a4{
+      margin-left: 20px;
+      margin-top: 30px;
+    }
+    .contact-form label{
+      color: #004445;
+      font-size: 30px;
+    }
+    .contact-form input{
+      height:20px;
+      width:300px;
+     border: 2px solid  #004445;
+    background: none;
+   border-radius: 5px;
+   padding: 10px;
+    }
+    .contact-form textarea{
+      height: 100px;
+      width: 300px;
+      border: 2px solid  #004445;
+      background:none;
+      border-radius: 5px;
+      padding:10px;
+    }
+      .contact-form input:hover{
+        border: 2px solid #f8b400;
+      }
+      #contact-button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 20px;
+    background-color: #004445;
+    color:#f8b400;
+      } 
+      #contact-button:hover{
+      background-color: #004445c9;
+      scale: 1.05;
+      color: #ffffff;
+    }
+    footer{
+      height: 10vh;
+      background-color: #004445c9;
+     display:flex;
+    align-items:center;
+   justify-content:space-between;
+    }
+    footer span{
+      color: #faf5e4;
+      margin: 30px ;
+      margin-left: 50px;
+      margin-right: 70px;
+      font-size: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header id="head">
+    <div class="name">
+    <a href="home"><h1>Shriya Shekhawat </h1></a>
+    </div>
+    <div class="nav-menu">
+      <a href="#Home"><p>Home</p></a>
+      <a href="#About"><p>About</p></a>
+      <a href="#Services"><p>Services</p></a>
+      <a href="#Contact"><p>Contact</p></a>
+        <a href="#contact"><button class="btn">Hire me</button></a>
+    </div>
+  </header>
+   <main id="head">
+      <div class="container">
+      <div class="left">
+        <img src="/IMG_20250822_133230.jpg" height="350vh" width="350vw">
+      </div>
+      <div class="right">
+      <div class="content">
+        <h1>I'm a Full stack Developer </h1>
+        <br>
+        <br>
+        <p>"I am a passionate Full Stack Developer skilled in frontend and backend technologies. I design responsive interfaces, build robust servers, manage databases, and deliver seamless web applications ensuring user-friendly digital experiences."</p>
+        <br>
+        <br>
+        <button>My Resume</button>
+      </div>
+      </div>
+    </div>
+   </main>
+</body>
+ <div class="heading" id="about">
+    <h1>About</h1>
+  </div>
+<div class="about">
+  <div class="about-content">
+   <p>Hello 👋 </p>
+<br>
+<p>I’m a Full Stack Developer 💻 passionate about building scalable and user-friendly web applications🚀.</p><p>With expertise in frontend ✨ (React, Tailwind, JavaScript) and backend ⚡ (Node.js, Express, MongoDB, SQL), I love crafting seamless digital experiences 🌐.</p>
+<br>
+<p>I enjoy solving problems 🧩, blending creativity 🎨 with functionality 🔎, and continuously learning 📚 to stay ahead in tech. My goal is to turn ideas 💡 into impactful products that inspire and perform.</p>
+<br>
+<p>Let’s connect 🤝 and code the future together 🔥.</p>
+<br>
+Warm regards,
+[Shriya Shekhawat]
+  </div>
+</div>
+ <div class="heading" id="services">
+    <h1 class="s1">Services</h1>
+  </div>
+  <div class="services">
+    <div class="services-grid">
+    <div class="card"><h1>Web Development</h1></div>
+    <div class="card"><h1>API Integration</h1></div>
+    <div class="card"><h1>Database Design</h1></div>
+    <div class="card"><h1>UI Optimization</h1></div>
+    <div class="card"><h1>Server Management</h1></div>
+    <div class="card"><h1>Code Refactoring</h1></div>
+  </div>
+  </div>
+   <div class="heading" id="contact">
+    <h1>Contact</h1>
+  </div>
+  <div class="contact">
+    <div class="contact-left">
+      <div class="left-center">
+        <h1>Get in touch </h1>
+        <br><br>
+        <p>I’d love to hear from you! Whether you have a project idea, a question, or just want to connect, feel free to reach out.Drop me a message anytime—I’ll get back to you as soon as possible.</p>
+     <div class="social-logo"
+        <img src="/1200px-Instagram_logo_2016.svg.png" height="90vh" width="90vw" class="a1">
+        <img src="/1200px-Facebook_icon.svg.png" height="90vh" width="90vw"class="a2">
+        <img src="/500px-LinkedIn_logo_initials.png" height="90vh" width="90vw" class="a3">
+        <img src="/печать-201003176.jpg" height="90vh" width="90vw" class="a4">
+    </div>
+    </div>
+  </div>
+    <div class="contact-right">
+     <div class="contact-form">
+       <form>
+       <label for="name">Your Name</label><br>
+       <input type="text">
+       <br><br>
+       <label for="Email">Your Email</label><br>
+       <input type="email">
+       <br><br>
+       <label for="ask">Ask Question </label><br>
+       <textarea name="" id=""></textarea>
+       <br><br>
+       <button id="contact-button">Submit</button>
+       </form>
+     </div>
+    </div>
+    </div>
+    <footer>
+      <span>@Copyright-Shriya Shekhawat</span>
+      <span>Contact- +918983576431</span>
+    </footer>
+</html>
